@@ -1,8 +1,9 @@
 # Damyan Deshev
 
-I build local-first AI systems that make model behavior inspectable: exact recall, evidence logs, token-level diagnostics, benchmark harnesses, and deterministic product workflows.
+LLM inference engineering, GPU/NPU kernel optimization, quantization, MoE pruning, distributed inference, model fine-tuning, LoRA, weight surgery, agentic AI, autonomous systems, mechanistic interpretability, computational epistemology and philosophical crises. 
+Professional bottleneck hunter and GPU torturer. 
 
-Most of my work sits at the edge between infrastructure, retrieval, model evaluation, and small tools that solve real problems without turning into platforms for their own sake.
+My hardware did consent to any of this. Sorry, hardware :(
 
 ## AI Systems And Evaluation
 
